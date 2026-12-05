@@ -41,4 +41,4 @@ checkOCSPStatus accepted the response without checking its freshness
 
 ## Upstream issue
 
-See the issue linked from this repository's description.
+https://github.com/apple/app-store-server-library-node/issues/485
