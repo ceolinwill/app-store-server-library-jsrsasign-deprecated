@@ -1,0 +1,12 @@
+{
+  "name": "app-store-server-library-jsrsasign-deprecated",
+  "private": true,
+  "version": "1.0.0",
+  "description": "@apple/app-store-server-library 3.1.0 depends on the deprecated jsrsasign and still accepts OCSP responses with any thisUpdate/nextUpdate",
+  "scripts": {
+    "check": "node check.cjs"
+  },
+  "dependencies": {
+    "@apple/app-store-server-library": "3.1.0"
+  }
+}
